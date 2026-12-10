@@ -1,0 +1,17 @@
+{
+    "schemaVersion":  1,
+    "product":  "glucodesk",
+    "hardwareRevision":  "1",
+    "channel":  "development",
+    "version":  "1.9.1",
+    "releaseSequence":  2,
+    "minimumVersion":  "1.9.0",
+    "publishedAt":  "2026-12-10T03:29:00Z",
+    "sourceCommit":  "def001a376e94108b8e6aaa50c2fdc6a2f27a8ae",
+    "firmware":  {
+                     "url":  "https://github.com/Project-Five-Labs/p5l-glucoview-releases/releases/download/glucodesk%2Fv1.9.1/glucodesk-v1.9.1.bin",
+                     "size":  1428592,
+                     "sha256":  "3f0a041bcfa6c50dd6ae918edf379844eb8e352c8d30e9aa4d628a7b6fcea0b0"
+                 },
+    "signingKeyId":  "p5l-glucoview-dev-001"
+}
