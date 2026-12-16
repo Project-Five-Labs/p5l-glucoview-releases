@@ -16,3 +16,7 @@ Update this file with each project change, including verification and limitation
 
 - The latest GlucoDesk development manifest is 1.9.10. Existing handoff records signature, digest and source verification. Physical wireless installation and long-running stability remain unverified. This audit did not change release files.
 - Git status and remote default branch reviewed during the workspace audit.
+
+## GlucoDesk 1.9.11 development release
+
+- Published sequence 12 from source 59aeba0. The release pipeline verified the signed manifest, artifact identity and public firmware download. Remote main contains the updated channel manifest. Physical installation and recovery remain unverified.
