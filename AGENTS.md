@@ -5,3 +5,9 @@ Update this file with each project change, including verification and limitation
 ## Recent changes
 
 - Published the signed GlucoGo 1.0.3 development manifest and signature. Verified the ECDSA signature, firmware SHA-256, source commit and GitHub release asset digest. Physical wireless installation from an older board remains unverified.
+## GlucoDesk 1.9.10 development release
+
+- Published the signed development manifest and firmware asset for sequence 11.
+- Verified the manifest signature, firmware SHA-256, source commit and public
+  release asset digest. The remote manifest reports 1.9.10.
+- Physical wireless installation and long-running stability remain unverified.
